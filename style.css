@@ -34,4 +34,5 @@ section .lead { color: #fff; font-size: 22px; line-height: 1.4; }
   main { padding: 0 20px 64px; }
   section { display: block; padding: 40px 0; }
   h2 { margin-bottom: 20px; font-size: 27px; }
+  :lang(ru) h2 { font-size: clamp(20px, 6.6vw, 27px); line-height: 1.12; overflow-wrap: anywhere; }
 }
